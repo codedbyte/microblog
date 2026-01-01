@@ -1,0 +1,22 @@
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Database
+app.db
+*.sqlite3
+
+# Flask instance folder
+instance/
+
+# Environment variables (API keys, secrets)
+.env
+
+# MacOS junk (if you or teammates use Mac)
+.DS_Store
